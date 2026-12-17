@@ -581,7 +581,18 @@ for (const [i, team] of game.players.entries()){
 // 2. Use a loop to calculate the average odd and log it to the console 
 // (We already studied how to calculate averages, you can go check if you don't remember)
 
-
+// return values in array from object
+const odds = Object.values(game.odds);
+let avg = 0;
+console.log(odds);
+// of takes every value/element from the array and assign it to the `odd`
+// const because every time value `odd` is assigned again
+for (const odd of odds){
+  avg += odd;
+}
+// divide the sum of all odds by the length of the array to get the average
+avg /= odds.length;
+console.log(`Average odd: ${avg}`);
 
 
 
