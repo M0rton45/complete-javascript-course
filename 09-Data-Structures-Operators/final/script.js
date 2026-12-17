@@ -562,13 +562,24 @@ const game = {
 // 1. Loop over the game.scored array and print each player name to the console, 
 // along with the goal number (Example: "Goal 1: Lewandowski")
 
-for (const x = 0; x < game.scored.length; x++) {
-  console.log(`Goal ${x + 1}: ${game.scored[x]}`);
+// entries() method returns index and value of the array
+// if there is two array in array, 
+// it will return asign index and values from array
+
+for (const [i, player] of game.scored.entries()){
+  console.log(`Goal ${i + 1}: ${player}`);
+}
+
+for (const [i, team] of game.players.entries()){
+  console.log(`Team ${i + 1}:`);
+  for (const [j, player] of team.entries()){
+    console.log(`Player ${j + 1}: ${player}`);
+  }
 }
 
 
-
-
+// 2. Use a loop to calculate the average odd and log it to the console 
+// (We already studied how to calculate averages, you can go check if you don't remember)
 
 
 
